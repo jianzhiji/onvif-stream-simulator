@@ -1,0 +1,9 @@
+此目录用于「绿色免解包」部署。
+
+exe 内置了 ffmpeg.exe / ffprobe.exe（PyInstaller --add-binary 打进 bin/），
+默认不需要这里的任何文件。
+
+如果你想让程序启动更快（跳过 200MB 解包），把 ffmpeg.exe 和 ffprobe.exe 复制到本目录
+（与 exe 同级的 bin/），程序会优先使用它，而不是包内的副本。
+
+也可以用环境变量指定：set ONVIF_FFMPEG_DIR=D:\ffmpeg\bin
